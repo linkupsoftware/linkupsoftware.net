@@ -17,7 +17,7 @@ Preview locally: `python3 -m http.server 8000` in this folder, then open http://
 3. At the domain's DNS provider, add:
    - `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `AAAA` records for `@`: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-   - `CNAME` for `www` → `dbevan770.github.io`
+   - `CNAME` for `www` → `linkupsoftware.github.io`
    
    Leave the Proton Mail records (`MX`, the `TXT` verification/SPF/DMARC records and the DKIM `CNAME`s) as they are: the website records don't touch them.
 4. Once GitHub shows the domain as verified, tick **Enforce HTTPS**.
