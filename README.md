@@ -5,10 +5,13 @@ The LinkUpSoftware website: plain static HTML and CSS, no build step.
 | URL | File | Used for |
 |-----|------|----------|
 | https://linkupsoftware.net/ | `index.html` | Company home page (Apple's organization enrollment wants one) |
-| https://linkupsoftware.net/iron-squire/ | `iron-squire/index.html` | Iron Squire page and **Support URL** in App Store Connect |
-| https://linkupsoftware.net/iron-squire/privacy/ | `iron-squire/privacy/index.html` | **Privacy Policy URL** in App Store Connect, and the app's in-app link |
+| https://linkupsoftware.net/oakstrong | `oakstrong.html` | Oakstrong page and **Support URL** in App Store Connect |
+| https://linkupsoftware.net/oakstrong/privacy | `oakstrong/privacy.html` | **Privacy Policy URL** in App Store Connect, and the app's in-app link |
+| https://linkupsoftware.net/iron-squire/ and `/iron-squire/privacy/` | `iron-squire/…/index.html` | Redirects: the app was called Iron Squire until December 2026. Keep them for old links. |
 
-Preview locally: `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
+GitHub Pages serves `name.html` at `/name`, so page addresses don't need a trailing slash. Link to them without one (`/oakstrong`, not `/oakstrong/`).
+
+Preview locally: `python3 -m http.server 8000` in this folder, then open http://localhost:8000. The local server needs the `.html` on the end (http://localhost:8000/oakstrong.html); GitHub Pages doesn't.
 
 ## Hosting (GitHub Pages)
 
