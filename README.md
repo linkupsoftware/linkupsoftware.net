@@ -1,6 +1,6 @@
 # linkupsoftware.net
 
-The LinkUpSoftware website: plain static HTML and CSS, no build step.
+The Link Up Software website: plain static HTML and CSS, no build step.
 
 | URL | File | Used for |
 |-----|------|----------|
