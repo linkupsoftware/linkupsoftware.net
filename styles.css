@@ -33,4 +33,6 @@ a { color: var(--accent); }
 .hero { display: flex; gap: 20px; align-items: center; margin: 0 0 20px; }
 .hero img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
 .pill { display: inline-block; background: var(--card); color: var(--muted); border-radius: 999px; padding: 4px 12px; font-size: 14px; }
+.pill.store { background: #0071e3; color: #fff; text-decoration: none; font-weight: 600; }
+.pill.store:hover { background: #0077ed; }
 footer { max-width: 680px; margin: 0 auto; padding: 16px 24px 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; }
